@@ -1,0 +1,5 @@
+{
+  "name": "Pomi Birthday",
+  "description": "A magical 3D interactive birthday site for Pomi's 1st birthday using Gemini to generate personalized stories from photos.",
+  "requestFramePermissions": []
+}

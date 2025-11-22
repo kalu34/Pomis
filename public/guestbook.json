@@ -1,0 +1,16 @@
+[
+  {
+    "id": "seed-1",
+    "name": "Samson Kassu",
+    "message": "Happy 1st Birthday Pomi! You are the sunshine of our lives. We love you so much!",
+    "aiResponse": "Ba ba da! (Translation: I love you too! Can I have a cookie now?)",
+    "timestamp": 1709337600000
+  },
+  {
+    "id": "seed-2",
+    "name": "Lina Alemayhu",
+    "message": "Look at that pilot outfit! You are going to go places, little one.",
+    "aiResponse": "Vroom vroom! (Translation: Prepare for takeoff, Auntie!)",
+    "timestamp": 1709424000000
+  }
+]
